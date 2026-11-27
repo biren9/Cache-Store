@@ -40,7 +40,4 @@ final class CacheWrapperTests: XCTestCase {
         XCTAssertEqual(startUpObject, loadedObject, "Invalid Result! Date is not equal")
     }
     
-    static var allTests = [
-        ("testPersistAndLoadWrapper", testPersistAndLoadWrapper)
-    ]
 }

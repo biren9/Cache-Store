@@ -58,9 +58,4 @@ final class CacheMeasure: XCTestCase {
         }
     }
     
-    static var allTests = [
-        ("testMeasureSingle", testMeasureSingle),
-        ("testMeasureBatch", testMeasureBatch),
-        ("testMeasureRead", testMeasureRead)
-    ]
 }

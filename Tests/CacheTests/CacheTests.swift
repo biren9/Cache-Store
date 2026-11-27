@@ -162,15 +162,4 @@ final class CacheTests: XCTestCase {
         XCTAssertEqual(countAfterContains, 2, "Found unexpected file")
     }
     
-    static var allTests = [
-        ("testInfo", testInfo),
-        ("testSize", testSize),
-        ("testDuration", testDuration),
-        ("testDeleteSingle", testDeleteSingle),
-        ("testDeleteAll", testDeleteAll),
-        ("testPersistMultiple", testPersistMultiple),
-        ("testPersistAndLoad", testPersistAndLoad),
-        ("testFileExists", testFileExists),
-        ("testAvailableFiles", testAvailableFiles)
-    ]
 }
